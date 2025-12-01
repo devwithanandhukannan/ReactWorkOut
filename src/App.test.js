@@ -1,8 +1,10 @@
+// src/App.test.js
 import { render, screen } from '@testing-library/react';
 import App from './App';
 
-test('renders learn react link', () => {
+test('renders anandhu text', () => { // Changed test description
   render(<App />);
-  const linkElement = screen.getByText(/learn react/i);
+  // Check for the text "anandhu" (case insensitive)
+  const linkElement = screen.getByText(/anandhu/i); 
   expect(linkElement).toBeInTheDocument();
 });

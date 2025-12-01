@@ -1,25 +1,20 @@
-import logo from './logo.svg';
-import './App.css';
-
-function App() {
-  return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
-  );
+import Studyusestate from "./study_hooks/study_usestate"
+import StudyuseEffect from "./study_hooks/study_useeffect"
+import Studyuseref from "./study_hooks/study_useref"
+import Studyusecallback from "./study_hooks/study_usecallback"
+import Studycontext from "./study_hooks/study_createcontext"
+import UseCustomcounter from "./study_hooks/study_customHook"
+import Study from "./study_hooks/study"
+const App = () => {
+    return (
+        // <Studyusestate/>
+        // <StudyuseEffect/>
+        // <Studyuseref/>
+        // <Studyusecallback/>
+        // <Studycontext/>
+        // <UseCustomcounter/>
+        <Study/>
+        
+    )
 }
-
-export default App;
+export default App
